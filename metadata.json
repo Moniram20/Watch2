@@ -1,0 +1,6 @@
+{
+  "name": "Analog and Digital Watch",
+  "description": "A premium real-time luxury analog and digital watch web application featuring glowing custom themes, realistic ticks, and ambient floating particles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
